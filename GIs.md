@@ -23,6 +23,9 @@ $identifier = [
 `$outputs` must be used defined in the function that returns the `$identifier`. For instance, in the `CELFileReader` found in the [gtBio library:](https://github.com/smithjessk/gtBio/blob/master/bio/GIs/CELFileReader.h.php)
 
 ```php
+$fType = lookupType('float');
+$sType = lookupType('smallint');
+
 $outputs = array_combine(array_keys($outputs),
         [lookupType('bio::Variable_Matrix', ['type' => $fType]),
          lookupType('bio::Variable_Matrix', ['type' => $fType]),
