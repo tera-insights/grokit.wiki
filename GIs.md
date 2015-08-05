@@ -6,7 +6,7 @@ A GI is used to produce tuples through some mechanism. Common production methods
 
 ### Required
 
-The following parameters must be present in all `GI` waypoints:
+The following parameters must be present in all `GI` waypoints' identifiers:
 
 ```php
 $identifier = [
