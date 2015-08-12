@@ -13,5 +13,20 @@ The following parameters must be present in all `GIST` waypoints' identifiers:
 
 ```php
 $identifier = [
-  
+    'kind'            => 'GIST',
+    'name'            => generate_name('RFB'),
+    'system_headers' => ['System headers', 'go', 'here'],
+    'user_headers'   => ['User headers', 'go', 'here'],
+    'lib_headers'    => ['Headers from your library', 'go', 'here'],
+    'libraries'      => ['Libraries to link against during compilation'],
+    'iterable'        => true,
+    'intermediate'    => false,
+    'output'          => $outputs,
+    'result_type'     => $result_type,
+];
+```
+```php
+[
+    'extra'           => ['Used to know various values at PHP compile time'],
 ]
+```
