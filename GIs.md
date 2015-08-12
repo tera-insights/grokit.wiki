@@ -1,6 +1,6 @@
 # Generalized Input
 
-A GI is used to produce tuples through some mechanism. Common production methods include reading from the disk or producing data from a statistical distribution.
+A `GI` is used to produce tuples through some mechanism. Common production methods include reading from the disk or producing data from a statistical distribution.
 
 ## Parameters
 
