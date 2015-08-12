@@ -9,23 +9,30 @@ A `GIST` is used in queries that require examining large datasets in their entir
 ### Required
 The following parameters must be present in all `GIST` waypoints' identifiers:
 
-* `'kind'` Must be `'GIST'`. 
+`'kind'` 
+: Must be `'GIST'`. 
 
-* `'name'` Typically randomly generated using, e.g., `generate_name('Your_class_name')`
+`'name'` 
+: Typically randomly generated using, e.g., `generate_name('Your_class_name')`
 
-* `'output'` An associative array mapping output names to their types. See below for an example
+`'output'` 
+: An associative array mapping output names to their types. See below for an example
 
-* `'result_type'` Can be `'single'`, `'multi'`, or `'fragment'`. `'single'` means that each tuple produces one output tuple, `'multi'` means that each tuple produces multiple output tuples, and `'fragment'` means that data is passed along as it goes.
+`'result_type'` 
+: Can be `'single'`, `'multi'`, or `'fragment'`. `'single'` means that each tuple produces one output tuple, `'multi'` means that each tuple produces multiple output tuples, and `'fragment'` means that data is passed along as it goes.
 
 ### Optional
 
 The following parameters either have a default value or are not required at all.
 
-* `'extra'` Used to know various values at PHP compile time.
+`'extra'` 
+: Used to know various values at PHP compile time.
 
-* `'iterable'` Defaults to false. If true, while `ShouldIterate` returns true, the process is repeated.
+`'iterable'`
+:  Defaults to false. If true, while `ShouldIterate` returns true, the process is repeated.
 
-* `'intermediate'` Defaults to false. If true, data is produced after each iteration.
+`'intermediate'`
+: Defaults to false. If true, data is produced after each iteration.
 
 ### Example
 
