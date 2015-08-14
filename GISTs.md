@@ -28,8 +28,14 @@ The following parameters either have a default value or are not required at all.
 `'system_headers'`
 : Defaults to an empty array. Put here any system headers to be linked against.
 
+`'libraries'`
+: Defaults to an empty array. Put here any libraries to link against. 
+
 `'user_headers'`
 : Defaults to an empty array. Put here any user headers to be linked against.
+
+`'lib_headers'`
+: Defaults to an empty array. Put here any headers you want to link against from the `include` folder.
 
 `'extra'` 
 : Defaults to an empty array. Used to know various values at PHP compile time.
