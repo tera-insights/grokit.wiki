@@ -25,8 +25,14 @@ The following parameters must be present in all `GIST` waypoints' identifiers:
 
 The following parameters either have a default value or are not required at all.
 
+`'system_headers'`
+: Defaults to an empty array. Put here any system headers to be linked against.
+
+`'user_headers'`
+: Defaults to an empty array. Put here any user headers to be linked against.
+
 `'extra'` 
-: Used to know various values at PHP compile time.
+: Defaults to an empty array. Used to know various values at PHP compile time.
 
 `'iterable'`
 :  Defaults to false. If true, while `ShouldIterate` returns true, the process is repeated.
