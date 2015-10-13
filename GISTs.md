@@ -66,3 +66,18 @@ $identifier = [
 
 return $identifier;
 ```
+
+## Methods
+
+A `GIST` class must implement the following methods:
+
+```c++
+using WorkUnit = std::pair<LocalScheduler*, cGLA*>;
+using WorkUnits = std::vector<WorkUnit>;
+
+void PrepareRound(WorkUnits& workers, int numThreads) {}
+void DoStep(Task& task, cGLA& gla) {}
+void GetResult(<?=typed_ref_args($output)?>) {}
+``` 
+
+Note that, for these methods to compile, you must also define structs or classes for `LocalScheduler` and `cGLA`. An example can be found [here](https://github.com/tera-insights/statistics/blob/master/GISTs/randomForestBatch.h.php#L128). 
