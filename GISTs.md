@@ -75,7 +75,7 @@ A `GIST` class must implement the following methods:
 using WorkUnit = std::pair<LocalScheduler*, cGLA*>;
 using WorkUnits = std::vector<WorkUnit>;
 
-void PrepareRound(WorkUnits& workers, int numThreads) {}
+void PrepareRound(WorkUnits& workers, int suggested_num_workers) {}
 void DoStep(Task& task, cGLA& gla) {}
 void GetResult(<?=typed_ref_args($output)?>) {}
 ``` 
