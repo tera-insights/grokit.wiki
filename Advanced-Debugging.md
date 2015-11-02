@@ -1,0 +1,1 @@
+The GrokIt system can be run through gdb using the shell command `grokit [-o] debug [path]`, where the `-o` option turns off optimization and `path` represents the path of the piggy file for the query.
