@@ -422,7 +422,7 @@
 
 <h3 id="join">Join</h3>
 
-<p>In order to combine two datasets row-by-row, a <strong>join</strong> can be used. Given a number of attributes from one waypoint (the <em>left</em>) and the same amount of attributes from another (the <em>right</em>), the <strong>join</strong> will produce the subset of their Cartesian product in which the attributes from the left were each equal to the corresponding attribute of the right. In layman terms, the join will proceed through the left row-by-row. For each tuple, it will seek to match the given attributes to tuples in the right. Whenever it finds a match, it will concatenate the two matching tuples and add them to the result. If possible, the user should place the smalelr of the two tables on the right; doing so improves both run-time and memory usage.</p>
+<p>In order to combine two datasets row-by-row, a <strong>join</strong> can be used. Given a number of attributes from one waypoint (the <em>left</em>) and the same amount of attributes from another (the <em>right</em>), the <strong>join</strong> will produce the subset of their Cartesian product in which the attributes from the left were each equal to the corresponding attribute of the right. In layman terms, the join will proceed through the left row-by-row. For each tuple, it will seek to match the given attributes to tuples in the right. Whenever it finds a match, it will concatenate the two matching tuples and add them to the result. If possible, the user should place the smaller of the two tables on the right; doing so improves both run-time and memory usage.</p>
 
 <p>In order to match values that are based on an expression and not a single attribute, it is necessary to first use a <strong>Generator</strong>.</p>
 
